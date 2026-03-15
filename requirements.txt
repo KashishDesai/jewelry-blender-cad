@@ -1,0 +1,10 @@
+# Post-processing dependencies (run outside Blender)
+# Blender ships its own Python — these are only for the pipeline scripts
+
+Pillow>=10.0.0          # Image processing, thumbnail generation
+numpy>=1.24.0           # Math utilities for camera path calculations
+tqdm>=4.65.0            # Progress bars for batch rendering
+colorama>=0.4.6         # Colored terminal output on Windows
+click>=8.1.0            # CLI argument parsing for pipeline scripts
+PyYAML>=6.0             # YAML config support
+rich>=13.0.0            # Rich terminal output / progress display

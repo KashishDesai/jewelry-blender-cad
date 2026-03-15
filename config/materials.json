@@ -1,0 +1,159 @@
+{
+  "metals": {
+    "yellow_gold": {
+      "base_color": [1.0, 0.766, 0.336, 1.0],
+      "metallic": 1.0,
+      "roughness": 0.05,
+      "specular": 0.9,
+      "anisotropy": 0.3,
+      "anisotropy_rotation": 0.0,
+      "clearcoat": 0.1,
+      "clearcoat_roughness": 0.03,
+      "ior": 0.47,
+      "karat_variants": {
+        "24k": [1.0, 0.843, 0.0, 1.0],
+        "18k": [1.0, 0.766, 0.336, 1.0],
+        "14k": [0.94, 0.72, 0.32, 1.0],
+        "10k": [0.88, 0.65, 0.28, 1.0]
+      }
+    },
+    "white_gold": {
+      "base_color": [0.95, 0.95, 0.97, 1.0],
+      "metallic": 1.0,
+      "roughness": 0.04,
+      "specular": 0.95,
+      "anisotropy": 0.2,
+      "anisotropy_rotation": 0.0,
+      "clearcoat": 0.2,
+      "clearcoat_roughness": 0.02,
+      "rhodium_plated": true,
+      "rhodium_color": [0.98, 0.98, 1.0, 1.0]
+    },
+    "rose_gold": {
+      "base_color": [0.93, 0.57, 0.49, 1.0],
+      "metallic": 1.0,
+      "roughness": 0.06,
+      "specular": 0.85,
+      "anisotropy": 0.25,
+      "anisotropy_rotation": 0.0,
+      "karat_variants": {
+        "18k": [0.93, 0.57, 0.49, 1.0],
+        "14k": [0.90, 0.51, 0.44, 1.0]
+      }
+    },
+    "sterling_silver": {
+      "base_color": [0.97, 0.97, 0.98, 1.0],
+      "metallic": 1.0,
+      "roughness": 0.07,
+      "specular": 0.88,
+      "anisotropy": 0.15,
+      "oxidation_amount": 0.0
+    },
+    "platinum": {
+      "base_color": [0.97, 0.97, 1.0, 1.0],
+      "metallic": 1.0,
+      "roughness": 0.04,
+      "specular": 0.96,
+      "anisotropy": 0.1,
+      "clearcoat": 0.1
+    },
+    "palladium": {
+      "base_color": [0.96, 0.96, 0.98, 1.0],
+      "metallic": 1.0,
+      "roughness": 0.05,
+      "specular": 0.93
+    }
+  },
+  "gemstones": {
+    "diamond": {
+      "ior": 2.417,
+      "transmission": 1.0,
+      "roughness": 0.0,
+      "dispersion": 0.044,
+      "base_color": [1.0, 1.0, 1.0, 1.0],
+      "color_tints": {
+        "D": [1.0, 1.0, 1.0, 1.0],
+        "G": [0.99, 0.99, 0.98, 1.0],
+        "J": [0.97, 0.97, 0.93, 1.0],
+        "fancy_yellow": [1.0, 0.95, 0.3, 1.0],
+        "fancy_pink": [1.0, 0.85, 0.88, 1.0],
+        "fancy_blue": [0.7, 0.85, 1.0, 1.0]
+      },
+      "caustics": true,
+      "subsurface": 0.0
+    },
+    "ruby": {
+      "ior": 1.762,
+      "transmission": 0.85,
+      "roughness": 0.01,
+      "base_color": [0.9, 0.05, 0.05, 1.0],
+      "subsurface": 0.1,
+      "subsurface_color": [1.0, 0.1, 0.1, 1.0],
+      "subsurface_radius": [0.5, 0.05, 0.05]
+    },
+    "emerald": {
+      "ior": 1.577,
+      "transmission": 0.80,
+      "roughness": 0.02,
+      "base_color": [0.05, 0.65, 0.15, 1.0],
+      "subsurface": 0.15,
+      "subsurface_color": [0.0, 0.9, 0.2, 1.0],
+      "subsurface_radius": [0.05, 0.5, 0.05]
+    },
+    "sapphire": {
+      "ior": 1.762,
+      "transmission": 0.85,
+      "roughness": 0.01,
+      "base_color": [0.05, 0.15, 0.85, 1.0],
+      "subsurface": 0.1,
+      "subsurface_color": [0.1, 0.2, 1.0, 1.0],
+      "subsurface_radius": [0.05, 0.05, 0.5],
+      "color_variants": {
+        "blue": [0.05, 0.15, 0.85, 1.0],
+        "pink": [0.95, 0.3, 0.5, 1.0],
+        "yellow": [0.95, 0.85, 0.1, 1.0],
+        "padparadscha": [0.98, 0.5, 0.3, 1.0]
+      }
+    },
+    "pearl": {
+      "ior": 1.53,
+      "transmission": 0.0,
+      "roughness": 0.05,
+      "base_color": [0.98, 0.95, 0.92, 1.0],
+      "metallic": 0.1,
+      "specular": 0.7,
+      "sheen": 0.8,
+      "sheen_roughness": 0.2,
+      "iridescence": 0.4,
+      "iridescence_ior": 1.53,
+      "color_variants": {
+        "white": [0.98, 0.95, 0.92, 1.0],
+        "cream": [0.96, 0.92, 0.82, 1.0],
+        "black_tahitian": [0.12, 0.12, 0.14, 1.0],
+        "golden": [0.92, 0.80, 0.45, 1.0]
+      }
+    },
+    "opal": {
+      "ior": 1.45,
+      "transmission": 0.3,
+      "roughness": 0.03,
+      "base_color": [0.95, 0.93, 0.90, 1.0],
+      "iridescence": 1.0,
+      "play_of_color": true,
+      "fire_colors": [
+        [1.0, 0.1, 0.0],
+        [1.0, 0.5, 0.0],
+        [0.0, 0.8, 0.2],
+        [0.0, 0.3, 1.0],
+        [0.6, 0.0, 1.0]
+      ]
+    }
+  },
+  "surface_finishes": {
+    "polished": { "roughness_multiplier": 1.0, "normal_strength": 0.0 },
+    "brushed": { "roughness_multiplier": 3.0, "normal_strength": 0.8, "brush_direction": "linear" },
+    "hammered": { "roughness_multiplier": 2.0, "normal_strength": 1.2, "pattern": "organic" },
+    "sandblasted": { "roughness_multiplier": 4.0, "normal_strength": 0.5 },
+    "matte": { "roughness_multiplier": 5.0, "normal_strength": 0.3 }
+  }
+}

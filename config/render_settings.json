@@ -1,0 +1,85 @@
+{
+  "engine": "CYCLES",
+  "device": "GPU",
+  "resolution": {
+    "width": 3840,
+    "height": 2160,
+    "percentage": 100
+  },
+  "samples": {
+    "render": 1024,
+    "viewport": 64,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.01,
+    "adaptive_min_samples": 128
+  },
+  "denoising": {
+    "enabled": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "input_passes": ["RGB", "ALBEDO", "NORMAL"],
+    "use_gpu": true
+  },
+  "ray_tracing": {
+    "max_bounces": 24,
+    "diffuse_bounces": 4,
+    "glossy_bounces": 16,
+    "transmission_bounces": 24,
+    "volume_bounces": 4,
+    "transparent_max_bounces": 24,
+    "caustics_reflective": true,
+    "caustics_refractive": true
+  },
+  "motion_blur": {
+    "enabled": true,
+    "shutter": 0.5,
+    "type": "CENTERED"
+  },
+  "depth_of_field": {
+    "enabled": true,
+    "focal_distance_auto": true,
+    "fstop": 8.0
+  },
+  "color_management": {
+    "display_device": "sRGB",
+    "view_transform": "Filmic",
+    "look": "High Contrast",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "sequencer_colorspace": "sRGB"
+  },
+  "output": {
+    "format": "PNG",
+    "color_depth": "16",
+    "color_mode": "RGBA",
+    "compression": 15,
+    "use_overwrite": true,
+    "use_placeholder": true
+  },
+  "video": {
+    "fps": 30,
+    "frames_total": 360,
+    "codec": "libx264",
+    "crf": 18,
+    "preset": "slow",
+    "pix_fmt": "yuv420p"
+  },
+  "lighting": {
+    "hdri_path": "assets/hdri/studio_product.hdr",
+    "hdri_rotation_degrees": 0,
+    "hdri_strength": 1.5,
+    "use_studio_lights": true,
+    "studio_key_strength": 3.0,
+    "studio_fill_strength": 1.0,
+    "studio_rim_strength": 2.0,
+    "shadow_catcher_enabled": true,
+    "background_color": [0.02, 0.02, 0.02, 1.0]
+  },
+  "camera": {
+    "360_radius": 0.18,
+    "elevation_degrees": 25,
+    "lens_mm": 100,
+    "sensor_width_mm": 36,
+    "clip_start": 0.001,
+    "clip_end": 100.0
+  }
+}

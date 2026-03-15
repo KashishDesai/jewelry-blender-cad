@@ -1,0 +1,73 @@
+# Blender
+*.blend1
+*.blend2
+*.blend3
+*.bak
+
+# Rendered output (large files — use Git LFS or exclude)
+output/renders/**/*.png
+output/renders/**/*.exr
+output/videos/*.mp4
+output/stl/*.stl
+output/exports/*.obj
+output/exports/*.fbx
+
+# Keep placeholder files
+!output/**/.gitkeep
+!assets/**/.gitkeep
+
+# HDRI environment maps (large binary files)
+assets/hdri/*.hdr
+assets/hdri/*.exr
+assets/hdri/*.hdri
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.temp
+/tmp/
+
+# FFmpeg intermediate files
+*.ts
+*.aac
+
+# Node (if using any tooling)
+node_modules/

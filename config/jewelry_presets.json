@@ -1,0 +1,206 @@
+{
+  "ring": {
+    "solitaire_diamond": {
+      "band_inner_diameter_mm": 17.0,
+      "band_width_mm": 2.0,
+      "band_thickness_mm": 1.8,
+      "band_profile": "comfort_fit",
+      "setting_type": "solitaire_prong",
+      "prong_count": 6,
+      "prong_height_mm": 3.5,
+      "stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 6.5,
+        "depth_mm": 4.0,
+        "carat_weight": 1.0,
+        "color": "D",
+        "clarity": "VS1"
+      },
+      "metal": "yellow_gold",
+      "karat": 18
+    },
+    "pave_band": {
+      "band_inner_diameter_mm": 17.0,
+      "band_width_mm": 3.0,
+      "band_thickness_mm": 2.0,
+      "band_profile": "flat",
+      "setting_type": "pave",
+      "stone_count": 24,
+      "stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 1.3,
+        "carat_weight": 0.01
+      },
+      "metal": "white_gold",
+      "karat": 18
+    },
+    "eternity_band": {
+      "band_inner_diameter_mm": 17.0,
+      "band_width_mm": 3.5,
+      "band_thickness_mm": 2.2,
+      "band_profile": "court",
+      "setting_type": "channel",
+      "stone_count": 18,
+      "stone": {
+        "type": "diamond",
+        "cut": "princess",
+        "diameter_mm": 2.5,
+        "carat_weight": 0.05
+      },
+      "metal": "platinum",
+      "karat": 950
+    },
+    "halo": {
+      "band_inner_diameter_mm": 17.0,
+      "band_width_mm": 1.8,
+      "band_thickness_mm": 1.5,
+      "band_profile": "comfort_fit",
+      "setting_type": "halo_prong",
+      "center_stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 5.0,
+        "carat_weight": 0.5
+      },
+      "halo_stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 1.2,
+        "count": 16
+      },
+      "metal": "white_gold",
+      "karat": 18
+    },
+    "trilogy": {
+      "band_inner_diameter_mm": 17.0,
+      "band_width_mm": 2.5,
+      "band_thickness_mm": 2.0,
+      "band_profile": "knife_edge",
+      "setting_type": "three_stone_prong",
+      "stones": [
+        { "type": "diamond", "cut": "round_brilliant", "diameter_mm": 5.5, "position": "center" },
+        { "type": "diamond", "cut": "round_brilliant", "diameter_mm": 3.5, "position": "left" },
+        { "type": "diamond", "cut": "round_brilliant", "diameter_mm": 3.5, "position": "right" }
+      ],
+      "metal": "rose_gold",
+      "karat": 18
+    },
+    "signet": {
+      "band_inner_diameter_mm": 19.0,
+      "band_width_mm": 8.0,
+      "band_thickness_mm": 2.5,
+      "band_profile": "flat",
+      "setting_type": "engraved_signet",
+      "face_width_mm": 12.0,
+      "face_height_mm": 14.0,
+      "face_shape": "oval",
+      "engraving": "monogram",
+      "metal": "yellow_gold",
+      "karat": 18
+    }
+  },
+  "necklace": {
+    "solitaire_pendant": {
+      "chain_type": "cable",
+      "chain_length_mm": 450,
+      "chain_link_diameter_mm": 1.2,
+      "chain_wire_thickness_mm": 0.7,
+      "bail_style": "simple_loop",
+      "pendant": {
+        "type": "solitaire_bezel",
+        "stone": {
+          "type": "diamond",
+          "cut": "round_brilliant",
+          "diameter_mm": 5.0,
+          "carat_weight": 0.5
+        }
+      },
+      "metal": "yellow_gold",
+      "karat": 18
+    },
+    "tennis_necklace": {
+      "chain_type": "tennis",
+      "chain_length_mm": 400,
+      "stone_count": 45,
+      "setting_type": "four_prong",
+      "stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 3.0,
+        "carat_weight": 0.1
+      },
+      "metal": "white_gold",
+      "karat": 18
+    }
+  },
+  "earring": {
+    "stud_round": {
+      "type": "stud",
+      "setting": "four_prong",
+      "post_type": "standard_butterfly",
+      "stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 4.0,
+        "carat_weight": 0.25
+      },
+      "metal": "white_gold",
+      "karat": 18
+    },
+    "drop_earring": {
+      "type": "drop",
+      "wire_style": "french_hook",
+      "drop_length_mm": 35,
+      "top_stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 3.0
+      },
+      "bottom_stone": {
+        "type": "sapphire",
+        "cut": "pear",
+        "length_mm": 8.0,
+        "width_mm": 5.0
+      },
+      "metal": "yellow_gold",
+      "karat": 18
+    },
+    "hoop": {
+      "type": "hoop",
+      "inner_diameter_mm": 25,
+      "tube_diameter_mm": 2.5,
+      "surface_finish": "polished",
+      "closure": "hinged_click",
+      "metal": "yellow_gold",
+      "karat": 18
+    }
+  },
+  "bracelet": {
+    "tennis_bracelet": {
+      "type": "tennis",
+      "length_mm": 180,
+      "stone_count": 30,
+      "setting_type": "four_prong",
+      "stone": {
+        "type": "diamond",
+        "cut": "round_brilliant",
+        "diameter_mm": 3.0,
+        "carat_weight": 0.1
+      },
+      "clasp": "box_with_safety",
+      "metal": "white_gold",
+      "karat": 18
+    },
+    "bangle": {
+      "type": "bangle",
+      "inner_diameter_mm": 60,
+      "tube_diameter_mm": 4.0,
+      "surface_finish": "brushed",
+      "closure": "solid",
+      "metal": "yellow_gold",
+      "karat": 18
+    }
+  }
+}
